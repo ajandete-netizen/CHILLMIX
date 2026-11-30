@@ -158,6 +158,7 @@ function openModal(id) {
     console.warn("No existe un modal con el id:", id);
     return;
   }
+  
   lastFocusedElement = document.activeElement;
   modal.classList.add("is-open");
   document.body.style.overflow = "hidden";

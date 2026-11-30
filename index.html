@@ -30,10 +30,9 @@
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#productos">Productos</a></li>
                 <li><a href="#beneficios">Beneficios</a></li>
-                <li><a href="#oferta">Oferta</a></li>
+                <li><a href="#experiencias">Experiencias</a></li>
                 <li><a href="#contacto">Contacto</a></li>
-                <li><a href="#visión">Visión</a></li>
-                <li><a href="#mision">Misión</a></li>
+               
             </ul>
 
             <button type="button" class="btn-primary" onclick="openWhatsApp('Hola, quiero hacer un pedido en CHILLMIX.')">
@@ -54,7 +53,7 @@
 
   <section class="intro" aria-labelledby="intro-title">
       <p class="intro-eyebrow">BIENVENIDO A CHILLMIX</p>
-      <h1 class="intro-title" id="intro-title">PREPARADAS EN.<br><span>DONDE ESTES.</span></h1>
+      <h1 id="inicio" class="intro-title" id="intro-title">PREPARADAS EN.<br><span>DONDE ESTES.</span></h1>
       <p class="intro-description">Queremos que en cualquier lugar, cualquier momento puedas disfrutar de nuestras papas preparadas.</p>
     </section>  
 
@@ -65,7 +64,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-card--video" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card__media media-card__video"
@@ -151,7 +150,7 @@
       <div class="container">
        <div class="section-heading reveal">
           <p class="section-subtitle">Explora nuestra variedad</p>
-          <h2 class="section-title">Nuestros Productos</h2>
+          <h2 id="productos" class="section-title">Nuestros Productos</h2>
           <p class="section-description">Descubre nuestra variedad de papas preparadas, listas para disfrutar en cualquier lugar.</p>
         </div>
 
@@ -173,19 +172,19 @@
 
            <!--SERVICIO 2- TARJETA-->
           <article class="product-card reveal">
-            <img src="img/CHILMIX(3).png" alt="CHILLMIX BRAVAS">
+            <img src="img/CHILMIX(3).png" alt="CHILLMIX MALAX">
             <div class="product-body">
               <span class="tag">Nuevo</span>
               <h3>Las clásicas que todos aman</h3>
-              <p class="price">$30 MXN</p>
-              <p class="description">Papas fritas con salsa brava y especias.</p>
+              <p class="price">$36 MXN</p>
+              <p class="description">Papas fritas con salsa macha, chile de árbol y especias.</p>
               <button type="button" class="btn card" onclick="openModal('modal-Nuevo')">¡Conócelas!</button>
             </div>
           </article>
 
            <!--SERVICIO 3- TARJETA-->
           <article class="product-card reveal">
-            <img src="img/CHILMIX(4).png" alt="CHILLMIX DULCES">
+            <img src="img/CHILMIX(4).png" alt="CHILLMIX DIABLAS">
             <div class="product-body">
               <span class="tag">Popular</span>
               <h3>Las deliciosas que todos aman</h3>
@@ -195,12 +194,72 @@
             </div>
           </article>
 
+          <!--SERVICIO 4- TARJETA-->
+          <article class="product-card reveal">
+            <img src="img/CHILMIX(1).png" alt="CHILLMIX BRAVAS">
+            <div class="product-body">
+              <span class="tag">Clásicas</span>
+              <h3>Las bravas de siempre</h3>
+              <p class="price">$38 MXN</p>
+              <p class="description">Papas onduladas bañadas en salsa brava tatemada con un toque ahumado.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Clasicas')">¡Conócelas!</button>
+            </div>
+          </article>
+
+          <!--SERVICIO 5- TARJETA-->
+          <article class="product-card reveal">
+            <img src="img/CHILMIX(6).png" alt="CHILLMIX CHAMOYAS">
+            <div class="product-body">
+              <span class="tag">Tendencia</span>
+              <h3>Dulces, chilosas y bien chamoyadas</h3>
+              <p class="price">$40 MXN</p>
+              <p class="description">Papas onduladas con chamoy espeso, chile en polvo y un toque de limón.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Tendencia')">¡Conócelas!</button>
+            </div>
+          </article>
+
+          <!--SERVICIO 6- TARJETA-->
+          <article class="product-card reveal">
+            <img src="img/CHILMIX(7).png" alt="CHILLMIX HABANERAS">
+            <div class="product-body">
+              <span class="tag">Edición Limitada</span>
+              <h3>Solo para valientes</h3>
+              <p class="price">$45 MXN</p>
+              <p class="description">Papas onduladas con salsa de chile habanero, las más picosas de la familia.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Edicion-Limitada')">¡Conócelas!</button>
+            </div>
+          </article>
+
+          <!--SERVICIO 7- TARJETA-->
+          <article class="product-card reveal">
+            <img src="img/CHILMIX(8).png" alt="CHILLMIX LIMONAS">
+            <div class="product-body">
+              <span class="tag">Novedad</span>
+              <h3>Frescas y con mucho limón</h3>
+              <p class="price">$35 MXN</p>
+              <p class="description">Papas onduladas con limón, sal de mar y un chorrito de salsa picante.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Novedad')">¡Conócelas!</button>
+            </div>
+          </article>
+
+          <!--SERVICIO 8- TARJETA-->
+          <article class="product-card reveal">
+            <img src="img/CHILMIX(9).png" alt="CHILLMIX QUESONAS">
+            <div class="product-body">
+              <span class="tag">Imperdible</span>
+              <h3>Las más cremosas del barrio</h3>
+              <p class="price">$42 MXN</p>
+              <p class="description">Papas onduladas con queso cheddar fundido y salsa picante.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Imperdible')">¡Conócelas!</button>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
 
     <!--SECCION DE DIFERENCIADORES-->
-    <section id="Diferenciador" class="differentiators">
+    <section id="beneficios" class="differentiators">
       <div class="container">
         <div class="section-heading reveal">      
           <h2 class="section-title">¿Por qué elegirnos?</h2>
@@ -238,7 +297,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">E X P E R I E N C I A S</p>
-          <h2>Lo que dicen nuestros clientes</h2>
+          <h2 id="experiencias">Lo que dicen nuestros clientes</h2>
         </div>
 
 
@@ -289,6 +348,8 @@
                 <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
               </div>
             </article>
+
+            
             </div>
             </div>
 
@@ -302,7 +363,7 @@
       <div class="container contact-panel reveal">
         <div class="contact-text">
           <p class="eyebrow">Nos encontramos en:</p>
-          <h2>¿Como que se te antoja hoy?</h2>
+          <h2 id="contacto">¿Como que se te antoja hoy?</h2>
           <p class="lead">Descubre el futuro de las papas preparadas.</p>
           <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero platicar sobre un detalle personalizado.')">¡Contactanos!</button>
         </div>
@@ -357,20 +418,21 @@
 <div id="modal-Nuevo" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Nuevo-title">
     <div class="modal-panel">
       <div class="modal-image">
-        <img src="img/CHILMIX(3).png" alt="Papas fritas con salsa brava y especias..">
+        <img src="img/CHILMIX(3).png" alt="CHILLMIX MALAX: papas onduladas con salsa macha y chile de árbol">
         <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Nuevo')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
         <h2 id="modal-Nuevo-title">Las clásicas que todos aman</h2>
-        <p class="price">$30 MXN</p>
-        <p>Papas fritas con salsa brava y especias.</p>
+        <p class="price">$36 MXN</p>
+        <p>Papas fritas con salsa macha, chile de árbol y especias.</p>
         <h3>Ingredientes:</h3>
         <ul>
           <li>Papas fritas</li>
-          <li>Salsa brava</li>
+          <li>Salsa macha</li>
+          <li>Chile de árbol</li>
           <li>Especias</li>
         </ul>
-        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las clásicas que todos aman.')">Pedir por WhatsApp</button>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX MALAX.')">Pedir por WhatsApp</button>
       </div>
     </div>
   </div>
@@ -380,7 +442,7 @@
 <div id="modal-Popular" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Popular-title">
     <div class="modal-panel">
       <div class="modal-image">
-        <img src="img/CHILMIX(4).png" alt="Las deliciosas que todos aman">
+        <img src="img/CHILMIX(4).png" alt="CHILLMIX DIABLAS: papas onduladas con salsa dulce y especias">
         <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Popular')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
@@ -397,6 +459,126 @@
       </div>
     </div>
   </div>
+
+
+<div id="modal-Clasicas" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Clasicas-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/CHILMIX(1).png" alt="CHILLMIX BRAVAS: papas onduladas con salsa brava tatemada">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Clasicas')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Clasicas-title">Las bravas de siempre</h2>
+        <p class="price">$38 MXN</p>
+        <p>Papas onduladas bañadas en salsa brava tatemada con un toque ahumado. El sabor clásico que nunca falla.</p>
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>Papas onduladas</li>
+          <li>Salsa brava tatemada</li>
+          <li>Chile guajillo</li>
+          <li>Pimentón ahumado</li>
+          <li>Sal de mar</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX BRAVAS.')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+<div id="modal-Tendencia" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Tendencia-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/CHILMIX(6).png" alt="CHILLMIX CHAMOYAS: papas onduladas con chamoy y chile">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Tendencia')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Tendencia-title">Dulces, chilosas y bien chamoyadas</h2>
+        <p class="price">$40 MXN</p>
+        <p>Papas onduladas con chamoy espeso, chile en polvo y un toque de limón. El equilibrio perfecto entre dulce, ácido y picante.</p>
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>Papas onduladas</li>
+          <li>Chamoy</li>
+          <li>Chile en polvo</li>
+          <li>Jugo de limón</li>
+          <li>Sal</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX CHAMOYAS.')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+<div id="modal-Edicion-Limitada" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Edicion-Limitada-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/CHILMIX(7).png" alt="CHILLMIX HABANERAS: papas onduladas con salsa de chile habanero">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Edicion-Limitada')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Edicion-Limitada-title">Solo para valientes</h2>
+        <p class="price">$45 MXN</p>
+        <p>Papas onduladas con salsa de chile habanero, las más picosas de la familia. Edición limitada: ¡pídelas antes de que se acaben!</p>
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>Papas onduladas</li>
+          <li>Salsa de chile habanero</li>
+          <li>Chile de árbol</li>
+          <li>Ajo</li>
+          <li>Sal de mar</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX HABANERAS (Edición Limitada).')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+<div id="modal-Novedad" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Novedad-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/CHILMIX(8).png" alt="CHILLMIX LIMONAS: papas onduladas con limón y salsa picante">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Novedad')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Novedad-title">Frescas y con mucho limón</h2>
+        <p class="price">$35 MXN</p>
+        <p>Papas onduladas con limón, sal de mar y un chorrito de salsa picante. Ligeras, ácidas y muy refrescantes.</p>
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>Papas onduladas</li>
+          <li>Jugo de limón</li>
+          <li>Sal de mar</li>
+          <li>Salsa picante</li>
+          <li>Chile piquín</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX LIMONAS.')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+<div id="modal-Imperdible" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Imperdible-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/CHILMIX(9).png" alt="CHILLMIX QUESONAS: papas onduladas con queso cheddar y salsa picante">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Imperdible')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Imperdible-title">Las más cremosas del barrio</h2>
+        <p class="price">$42 MXN</p>
+        <p>Papas onduladas con queso cheddar fundido y salsa picante. Cremosas por dentro, crujientes por fuera.</p>
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>Papas onduladas</li>
+          <li>Queso cheddar fundido</li>
+          <li>Salsa picante</li>
+          <li>Especias</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir las CHILLMIX QUESONAS.')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
 
 
   <script src="js/script.js"></script>
